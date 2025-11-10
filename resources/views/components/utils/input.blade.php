@@ -1,3 +1,1 @@
-<div>
-    <!-- The biggest battle is the war against ignorance. - Mustafa Kemal Atatürk -->
-</div>
+<input {{ $attributes->merge(['class' => 'w-full p-2 border border-gray-400 rounded-md']) }} type="{{ $type ?? 'text' }}" name="{{ $name ?? '' }}" id="{{ $id ?? '' }}" placeholder="{{ $placeholder ?? '' }}" />

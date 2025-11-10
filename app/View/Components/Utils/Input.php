@@ -11,9 +11,17 @@ class Input extends Component
     /**
      * Create a new component instance.
      */
-    public function __construct()
+    public $type;
+    public $name;
+    public $id;
+    public $placeholder;
+
+    public function __construct($type, $name, $id, $placeholder)
     {
-        //
+        $this->type = $type ;
+        $this->name = $name ;
+        $this->id = $id ;
+        $this->placeholder = $placeholder ;
     }
 
     /**

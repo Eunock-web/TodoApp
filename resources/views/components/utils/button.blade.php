@@ -1,3 +1,1 @@
-<div>
-    <!-- Walk as if you are kissing the Earth with your feet. - Thich Nhat Hanh -->
-</div>
+<button class=" btn bg-blue-500 w-full text-white text-center rounded-xl "> {{ $content }} </button>
