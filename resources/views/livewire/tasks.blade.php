@@ -13,7 +13,7 @@
             </div>
 
 
-            <form class="flex flex-col space-y-5" wire:submit.prevent="create" >
+            <form class="flex flex-col space-y-5" wire:submit.prevent="store" >
                 <div class="flex flex-col space-y-2">
                     <label for="title" class="text-gray-500 text-lg text-semibold font-serif"> Task Title </label>
                     <x-utils.input type="text" name="title" id="title" placeholder="Mention a title" wire:model="form.title" />
@@ -25,6 +25,16 @@
                     <x-utils.input type="text" name="description" id="description" placeholder=" What do you need to do?" wire:model="form.description" />
                 </div>
                 @error('form.description') <span class="text-red-500 text-sm"> {{ $message }} </span> @enderror
+
+                <div>
+                    <label for="status" class="text-gray-500 text-lg text-semibold font-serif"> Task Status </label>
+                    <select name="status" id="status" wire:model="form.status" class="w-full p-2 border border-gray-400 text-white rounded-md focus:ring-1 hover:ring-blue-500">
+                        <option value="pending" class="text-black"> Pending </option>
+                        <option value="in_progress" class="text-black"> In Progress </option>
+                        <option value="completed" class="text-black"> Completed </option>
+                    </select>
+                </div>
+                @error('form.status') <span class="text-red-500 text-sm"> {{ $message }} </span> @enderror
 
                 <div class="">
                     <button type="submit" class="shadow-cyan-500/50 bg-cyan-500 shadow-lg text-white px-6 py-2 rounded-xl w-full hover:cursor-pointer"> Add Task </button>

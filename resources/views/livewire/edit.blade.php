@@ -17,7 +17,7 @@
             <form class="flex flex-col space-y-5" wire:submit.prevent="update" >
                 <div class="flex flex-col space-y-2">
                     <label for="title" class="text-gray-500 text-lg text-semibold font-serif"> Task Title </label>
-                    <x-utils.input type="text" name="title" id="title" placeholder="Mention a title" wire:model="form.title" />
+                    <x-utils.input type="text" name="title" id="title" placeholder="Mention a title" wire:model="form.title" class="text-white" />
                 </div>
                 @error('form.title') <span class="text-red-500 text-sm"> {{ $message }} </span> @enderror
             
@@ -26,6 +26,16 @@
                     <x-utils.input type="text" name="description" id="description" placeholder=" What do you need to do?" wire:model="form.description" />
                 </div>
                 @error('form.description') <span class="text-red-500 text-sm"> {{ $message }} </span> @enderror
+
+                <div>
+                    <label for="status" class="text-gray-500 text-lg text-semibold font-serif"> Task Status </label>
+                    <select name="status" id="status" wire:model="form.status" class="w-full p-2 border border-gray-400 text-white rounded-md focus:ring-1 hover:ring-blue-500">
+                        <option value="a faire" class="text-black"> A faire </option>
+                        <option value="en cours" class="text-black"> En cours </option>
+                        <option value="faite" class="text-black"> Faite </option>
+                    </select>
+                </div>
+                @error('form.status') <span class="text-red-500 text-sm"> {{ $message }} </span> @enderror
 
                 <div class="flex flex-row gap-2 justify-end ">
                     <button type="submit" class="btn btn-outline btn-error"> Cancel </button>

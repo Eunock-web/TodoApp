@@ -1,1 +1,1 @@
-<input {{ $attributes->merge(['class' => 'w-full p-2 border border-gray-400 rounded-md focus:ring-1 hover:ring-blue-500']) }} type="{{ $type ?? 'text' }}" name="{{ $name ?? '' }}" id="{{ $id ?? '' }}" placeholder="{{ $placeholder ?? '' }}" />
+<input {{ $attributes->merge(['class' => 'w-full p-2 border border-gray-400 text-white rounded-md focus:ring-1 hover:ring-blue-500']) }} type="{{ $type ?? 'text' }}" name="{{ $name ?? '' }}" id="{{ $id ?? '' }}" placeholder="{{ $placeholder ?? '' }}" />
